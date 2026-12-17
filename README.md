@@ -37,3 +37,7 @@ Some apps only work properly when started from Terminal, for example to use its 
 {shortcut = "6", name = "kdenlive", bundleID = "org.kde.Kdenlive",
  terminalCommand = "/Applications/kdenlive.app/Contents/MacOS/kdenlive"},
 ```
+
+## License
+
+[MIT](LICENSE)
