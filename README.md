@@ -26,8 +26,22 @@ Set these before `start()`.
 
 - **`modifiers`:** the keys held with every shortcut. The default is `{"cmd"}`.
 - **`apps`:** the list of shortcuts.
+- **`holdTime`:** how long to hold a shortcut to open its picker, in seconds. The default is `3`.
 
 Your shortcuts replace whatever apps already use for the same keys. Cmd+1, for example, no longer switches browser tabs.
+
+### Switching one shortcut between apps
+
+Give a shortcut `choices` instead of a `name`:
+
+```lua
+{shortcut = "2", choices = {
+  {name = "Visual Studio Code"},
+  {name = "Autodesk Fusion"},
+}},
+```
+
+Pressing it opens the first app in the list. Hold it for 3 seconds to pick a different one, which is then remembered, even after a restart.
 
 ### Starting an app through Terminal
 
